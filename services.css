@@ -1,0 +1,62 @@
+/* SERVICES PAGE */
+.services-section{
+min-height:100vh;
+padding:50px 20px;
+text-align:center;
+background:black;
+color:white;
+}
+.services-section h1{
+font-size:38px;
+margin-bottom:40px;
+color:#00f7ff;
+}
+/* CARDS GRID */
+.services-cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+justify-items:center;
+}
+.service-card{
+background:#111;
+padding:25px;
+border-radius:10px;
+width:100%;
+max-width:270px;
+transition:transform 0.3s ease, box-shadow 0.3s ease;
+text-align:center;
+}
+.service-card h3{
+color:#00f7ff;
+margin-bottom:10px;
+}
+.service-card p{
+color:#ccc;
+margin-bottom:15px;
+font-size:15px;
+line-height:1.5;
+}
+.service-card .btn{
+width:100%;
+}
+/* HOVER EFFECT */
+.service-card:hover{
+transform:translateY(-8px);
+box-shadow:0 8px 25px rgba(0,247,255,0.3);
+}
+/* BACK BUTTON */
+.back-btn{
+margin-top:40px;
+}
+/* RESPONSIVE MOBILE */
+@media(max-width:768px){
+.services-cards{
+grid-template-columns:1fr;
+gap:20px;
+}
+.service-card{
+max-width:90%;
+padding:20px;
+}
+}

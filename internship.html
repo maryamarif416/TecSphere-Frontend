@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TechSphere Internship</title>
+<link rel="stylesheet" href="internship.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body id="top">
+
+<section class="internship">
+    <h2>Apply for Internship</h2>
+    <p>Join TechSphere internship program and gain real-world experience.</p>
+
+    <form id="internshipForm" class="internship-form" enctype="multipart/form-data">
+        <input type="text" id="internName" placeholder="Full Name" required>
+        <input type="email" id="internEmail" placeholder="Email Address" required>
+
+        <!-- MOBILE NUMBER -->
+        <div class="mobile-input">
+            <span class="country-code">+92</span>
+            <input type="tel" id="internMobile" placeholder="Phone Number" maxlength="10" required>
+        </div>
+
+        <select id="internCourse" required>
+            <option value="">Select Course</option>
+            <option>Cyber Security</option>
+            <option>Digital Marketing</option>
+            <option>Web Development</option>
+            <option>UI/UX Design</option>
+            <option>SEO</option>
+            <option>Shopify</option>
+            <option>Graphics Design</option>
+            <option>Meta Ads</option>
+        </select>
+
+        <label class="upload-label" for="resumeFile">Upload Your CV (Optional)</label>
+        <input type="file" id="resumeFile" accept=".pdf,.doc,.docx">
+
+        <button type="submit" class="btn">Submit Application</button>
+    </form>
+
+    <!-- BACK BUTTON -->
+    <div class="back-button">
+        <a href="index.html" class="btn-outline">Back</a>
+    </div>
+</section>
+
+<script src="internship.js"></script>
+</body>
+</html>

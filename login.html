@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login | TechSphere</title>
+<link rel="stylesheet" href="login.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<section class="auth-container">
+    <h1>TechSphere Account</h1>
+
+    <!-- Tabs -->
+    <div class="auth-tabs">
+        <button type="button" id="loginTab" class="active">Login</button>
+        <button type="button" id="signupTab">Sign Up</button>
+    </div>
+
+    <!-- LOGIN FORM -->
+    <form id="loginForm" class="auth-form">
+        <input type="email" id="loginEmail" placeholder="Email Address" required>
+        <input type="password" id="loginPassword" placeholder="Password" required>
+        <button type="submit" class="btn">Login</button>
+    </form>
+
+    <!-- SIGNUP FORM -->
+    <form id="registerForm" class="auth-form hidden">
+        <input type="text" id="regName" placeholder="Full Name" required>
+        <input type="email" id="regEmail" placeholder="Email Address" required>
+        <div class="phone-field">
+            <span>+92</span>
+            <input type="tel" id="regMobile" maxlength="10" placeholder="Phone Number" required>
+        </div>
+        <input type="password" id="regPassword" placeholder="Password" required>
+        <label class="file-label" for="resumeFile">Upload Resume (Optional)</label>
+        <input type="file" id="regResumeFile" accept=".pdf,.doc,.docx">
+        <button type="submit" class="btn">Register</button>
+    </form>
+
+    <!-- Back button -->
+    <div class="back-btn">
+        <a href="index.html" class="btn-outline">Back</a>
+    </div>
+</section>
+
+<script src="login.js"></script>
+</body>
+</html>

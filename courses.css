@@ -1,0 +1,62 @@
+/* COURSES PAGE */
+.courses-section{
+min-height:100vh;
+padding:50px 20px;
+text-align:center;
+background:black;
+color:white;
+}
+.courses-section h1{
+font-size:38px;
+margin-bottom:40px;
+color:#00f7ff;
+}
+/* CARDS GRID */
+.courses-cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+justify-items:center;
+}
+.course-card{
+background:#111;
+padding:25px;
+border-radius:10px;
+width:100%;
+max-width:270px;
+transition:transform 0.3s ease, box-shadow 0.3s ease;
+text-align:center;
+}
+.course-card h3{
+color:#00f7ff;
+margin-bottom:10px;
+}
+.course-card p{
+color:#ccc;
+margin-bottom:15px;
+font-size:15px;
+line-height:1.5;
+}
+.course-card .btn{
+width:100%;
+}
+/* HOVER EFFECT */
+.course-card:hover{
+transform:translateY(-8px);
+box-shadow:0 8px 25px rgba(0,247,255,0.3);
+}
+/* BACK BUTTON */
+.back-btn{
+margin-top:40px;
+}
+/* RESPONSIVE MOBILE */
+@media(max-width:768px){
+.courses-cards{
+grid-template-columns:1fr;
+gap:20px;
+}
+.course-card{
+max-width:90%;
+padding:20px;
+}
+}

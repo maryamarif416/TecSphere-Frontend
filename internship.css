@@ -1,0 +1,101 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+body{
+background:black;
+color:white;
+}
+/* SECTION */
+.internship{
+min-height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:40px 20px;
+}
+.internship h2{
+font-size:40px;
+margin-bottom:10px;
+}
+.internship p{
+color:#ccc;
+margin-bottom:30px;
+}
+/* FORM */
+.internship-form{
+background:#111;
+padding:40px;
+border-radius:10px;
+width:100%;
+max-width:400px;
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+.internship-form input,
+.internship-form select{
+padding:12px;
+border:none;
+border-radius:5px;
+outline:none;
+}
+.upload-label{
+text-align:left;
+font-size:14px;
+color:#aaa;
+}
+/* MOBILE INPUT */
+.mobile-input{
+display:flex;
+align-items:center;
+background:white;
+border-radius:5px;
+overflow:hidden;
+}
+.country-code{
+background:#ddd;
+padding:12px;
+color:black;
+font-weight:500;
+}
+.mobile-input input{
+border:none;
+flex:1;
+padding:12px;
+outline:none;
+}
+/* BUTTON */
+.btn{
+background:#00f7ff;
+border:none;
+padding:12px;
+color:black;
+font-weight:600;
+border-radius:5px;
+cursor:pointer;
+}
+.btn-outline{
+border:2px solid #00f7ff;
+padding:10px 25px;
+color:#00f7ff;
+text-decoration:none;
+border-radius:5px;
+}
+/* BACK BUTTON */
+.back-button{
+margin-top:30px;
+}
+/* MOBILE */
+@media(max-width:768px){
+.internship h2{
+font-size:32px;
+}
+.internship-form{
+padding:30px;
+}
+}
